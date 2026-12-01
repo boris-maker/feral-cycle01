@@ -4,8 +4,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex, nofollow">
-<title>FERAL CYCLE01 Proyección</title>
-<meta name="description" content="FERAL Machine · CYCLE01 · proyección anual 31.12.2026 → 31.12.2027. Borrador para conversar.">
+<title>FERAL × DWG CYCLE01</title>
+<meta name="description" content="FERAL Machine × Deep Web Gallery · CYCLE01 · proyección anual 31.12.2026 → 31.12.2027. Borrador para conversar.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Courier+Prime:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
@@ -21,7 +21,7 @@
 html{background:var(--paper)}
 body{font-family:"Courier Prime","Courier New",Courier,monospace;font-size:14px;line-height:1.45;color:var(--ink);background:var(--paper);-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
 a{color:inherit}
-.page{max-width:1180px;margin:0 auto;padding:48px var(--gut) 96px}
+.page{max-width:1180px;margin:0 auto;padding:32px var(--gut) 96px}
 
 /* ficha: columna de signatura + cuerpo */
 .card{display:grid;grid-template-columns:var(--call) minmax(0,1fr);column-gap:var(--gut);border-top:1px solid var(--ink);padding:18px 0 44px}
@@ -31,6 +31,12 @@ a{color:inherit}
 .lede{max-width:64ch;margin-bottom:22px}
 .small{font-size:12px}
 .up{text-transform:uppercase}
+
+/* firma */
+.sig{display:grid;grid-template-columns:var(--call) minmax(0,1fr);column-gap:var(--gut);border-top:2px solid var(--ink);border-bottom:1px solid var(--ink);padding:7px 0 6px;margin-bottom:40px;font-size:12px;text-transform:uppercase;line-height:1.4}
+.sig b{font-weight:700}
+.sig .x{display:inline-block;margin:0 .6em}
+.colo .sig{margin:0 0 12px}
 
 /* portada */
 .hero{display:grid;grid-template-columns:var(--call) minmax(0,1fr);column-gap:var(--gut);padding:6px 0 56px}
@@ -114,7 +120,7 @@ footer.colo{border-top:1px solid var(--ink);padding-top:14px;display:grid;grid-t
 @media (max-width:820px){
   :root{--gut:16px}
   .page{padding-top:28px}
-  .card,.hero,footer.colo{grid-template-columns:minmax(0,1fr)}
+  .card,.hero,footer.colo,.sig{grid-template-columns:minmax(0,1fr)}
   .card .call{margin-bottom:12px}
   .hero .call{margin-bottom:18px}
   .nums{grid-template-columns:repeat(3,minmax(0,1fr))}
@@ -133,6 +139,12 @@ footer.colo{border-top:1px solid var(--ink);padding-top:14px;display:grid;grid-t
 </head>
 <body>
 <main class="page">
+
+  <!-- firma -->
+  <div class="sig">
+    <div>F × DWG</div>
+    <div><b>FERAL Machine</b><span class="x">×</span><b>Deep Web Gallery</b> · documento en colaboración</div>
+  </div>
 
   <!-- 00 · portada -->
   <section class="hero">
@@ -265,9 +277,13 @@ CYC.01
     </div>
   </section>
 
-  <footer class="colo">
+  <div class="sig" style="margin-bottom:12px">
+    <div>F × DWG</div>
+    <div>Firmado en colaboración por <b>FERAL Machine</b><span class="x">×</span><b>Deep Web Gallery</b></div>
+  </div>
+  <footer class="colo" style="border-top:0;padding-top:0">
     <div>F · CYC.01 · 2027</div>
-    <div>FERAL Machine · CYCLE01 · proyección anual · borrador v0.1 · 30.11.2026<br>Fechas, formatos y ejes son propuesta. Decide el comité ejecutivo.</div>
+    <div>FERAL Machine × Deep Web Gallery · CYCLE01 · proyección anual · borrador v0.1 · 30.11.2026<br>Fechas, formatos y ejes son propuesta. Decide el comité ejecutivo.</div>
   </footer>
 </main>
 
